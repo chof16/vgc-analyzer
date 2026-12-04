@@ -1,0 +1,22 @@
+{
+  "name": "vgc-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.8.1",
+  "engines": {
+    "node": ">=22.22.2"
+  },
+  "imports": {
+    "#sprites/*": "./crates/sprites/*"
+  },
+  "scripts": {
+    "dev": "cargo run -p vgc-desktop",
+    "build": "pnpm player:prepare && cargo build --release -p vgc-desktop --bin vgc-analyzer",
+    "player:prepare": "node scripts/prepare-player.mjs",
+    "lint": "node --check public/player/bridge.js && node --check public/player/configure.js && node --check public/player/artwork.js && node --check crates/sprites/browser.js && node --check scripts/prepare-player.mjs && node --check scripts/player-cache.mjs && node --check scripts/release.mjs",
+    "test": "node --test scripts/prepare-player.test.mjs scripts/release.test.mjs scripts/player-cache.test.mjs",
+    "release:build": "node scripts/release.mjs build",
+    "release:audit": "node scripts/release.mjs audit --history"
+  }
+}

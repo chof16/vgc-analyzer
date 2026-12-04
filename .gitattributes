@@ -1,0 +1,9 @@
+# Checksummed resources and source must have identical bytes on every runner.
+* text=auto eol=lf
+*.png -text
+*.gif -text
+*.jpg -text
+*.jpeg -text
+*.webp -text
+*.ico -text
+*.zip -text

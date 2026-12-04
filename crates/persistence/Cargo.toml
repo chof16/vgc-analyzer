@@ -1,0 +1,17 @@
+[package]
+name = "vgc-persistence"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+vgc-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+rusqlite = { version = "0.41.1", features = ["bundled"] }
+uuid.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+vgc-replay-parser.workspace = true
+vgc-pokemon-data.workspace = true

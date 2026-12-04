@@ -1,0 +1,26 @@
+[workspace]
+members = ["crates/core", "crates/replay-parser", "crates/pokemon-data", "crates/sprites", "crates/analytics", "crates/persistence", "crates/application", "crates/desktop"]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.99"
+version = "1.0.0"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1.0.154"
+sha2 = "0.10"
+hmac = "0.12"
+uuid = { version = "1", features = ["v4"] }
+tempfile = "3"
+# GPUI 0.2.2's published archive dependency still uses the deprecated ENOATTR
+# alias. 0.2.186 retains that alias; newer bindings remove it on Linux.
+libc = "=0.2.186"
+vgc-core = { path = "crates/core" }
+vgc-replay-parser = { path = "crates/replay-parser" }
+vgc-persistence = { path = "crates/persistence" }
+vgc-analytics = { path = "crates/analytics" }
+vgc-application = { path = "crates/application" }
+vgc-pokemon-data = { path = "crates/pokemon-data" }
+vgc-sprites = { path = "crates/sprites" }

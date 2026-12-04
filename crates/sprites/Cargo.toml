@@ -1,0 +1,11 @@
+[package]
+name = "vgc-sprites"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[build-dependencies]
+serde_json.workspace = true
+
+[dev-dependencies]
+gif = "0.14.2"
