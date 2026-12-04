@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Javier Jiménez
+Copyright (c) 2026 chof16
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+This license applies to original VGC Analyzer code. Third-party components,
+reference data and artwork retain their own terms; see THIRD_PARTY_NOTICES.md.
