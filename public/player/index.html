@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' replay://localhost http://replay.localhost; style-src 'self' replay://localhost http://replay.localhost 'unsafe-inline'; img-src 'self' replay://localhost http://replay.localhost data:; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Local Showdown player</title>
+<link rel="stylesheet" href="/showdown/style/battle.css"><link rel="stylesheet" href="/player/player.css">
+<script src="/player/setup.js" defer></script>
+<script src="/showdown/js/lib/jquery-3.7.1.min.js" defer></script>
+<script src="/showdown/js/battle-sound.js" defer></script>
+<script src="/showdown/js/battledata.js" defer></script>
+<script src="/sprites/catalog.js" defer></script><script src="/sprites/browser.js" defer></script>
+<script src="/player/artwork.js" defer></script><script src="/player/configure.js" defer></script>
+<script src="/showdown/data/pokedex-mini.js" defer></script><script src="/showdown/data/pokedex-mini-bw.js" defer></script>
+<script src="/showdown/data/graphics.js" defer></script><script src="/showdown/data/pokedex.js" defer></script>
+<script src="/showdown/data/moves.js" defer></script><script src="/showdown/data/abilities.js" defer></script>
+<script src="/showdown/data/items.js" defer></script><script src="/showdown/js/battle-tooltips.js" defer></script>
+<script src="/showdown/js/battle.js" defer></script><script src="/player/bridge.js" defer></script>
+</head><body><main id="replay-view"><div id="stage"><div id="battle"></div></div><section id="commentary"><div class="commentary-heading"><h2>Battle log</h2><button id="latest" type="button" aria-label="Scroll battle log to latest event" hidden>Latest ↓</button></div><div id="log" class="battle-log" aria-label="Battle commentary" tabindex="0"></div></section></main></body></html>

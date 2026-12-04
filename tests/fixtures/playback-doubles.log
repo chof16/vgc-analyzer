@@ -1,0 +1,61 @@
+|gen|9
+|gametype|doubles
+|player|p1||
+|player|p2||
+|player|p1|Aster|1
+|player|p2|Mica|2
+|teamsize|p1|3
+|teamsize|p2|3
+|tier|[Gen 9] Doubles Custom Game
+|clearpoke
+|poke|p1|Gholdengo, L50|
+|poke|p1|Incineroar, L50, M|
+|poke|p1|Amoonguss, L50, M|
+|poke|p2|Flutter Mane, L50|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Urshifu-Rapid-Strike, L50, M|
+|teampreview
+|start
+|switch|p1a: Gholdengo|Gholdengo, L50|100/100
+|switch|p1b: Incineroar|Incineroar, L50, M|100/100
+|switch|p2a: Flutter Mane|Flutter Mane, L50|100/100
+|switch|p2b: Rillaboom|Rillaboom, L50, M|100/100
+|-ability|p1b: Incineroar|Intimidate
+|-unboost|p2a: Flutter Mane|atk|1
+|-unboost|p2b: Rillaboom|atk|1
+|turn|1
+|-terastallize|p1a: Gholdengo|Steel
+|move|p1b: Incineroar|Fake Out|p2b: Rillaboom
+|-damage|p2b: Rillaboom|91/100
+|cant|p2b: Rillaboom|flinch
+|move|p2a: Flutter Mane|Moonblast|p1a: Gholdengo
+|-resisted|p1a: Gholdengo
+|-damage|p1a: Gholdengo|82/100
+|move|p1a: Gholdengo|Make It Rain|p2a: Flutter Mane|[spread] p2a,p2b
+|-damage|p2a: Flutter Mane|28/100
+|-damage|p2b: Rillaboom|42/100
+|-unboost|p1a: Gholdengo|spa|1
+|upkeep
+|turn|2
+|switch|p1b: Amoonguss|Amoonguss, L50, M|100/100
+|move|p2a: Flutter Mane|Shadow Ball|p1a: Gholdengo
+|-damage|p1a: Gholdengo|31/100
+|move|p2b: Rillaboom|Wood Hammer|p1b: Amoonguss
+|-resisted|p1b: Amoonguss
+|-damage|p1b: Amoonguss|64/100
+|move|p1a: Gholdengo|Make It Rain|p2a: Flutter Mane|[spread] p2a,p2b
+|-damage|p2a: Flutter Mane|0 fnt
+|faint|p2a: Flutter Mane
+|-damage|p2b: Rillaboom|0 fnt
+|faint|p2b: Rillaboom
+|upkeep
+|switch|p2a: Urshifu|Urshifu-Rapid-Strike, L50, M|100/100
+|turn|3
+|move|p1b: Amoonguss|Spore|p2a: Urshifu
+|-status|p2a: Urshifu|slp
+|cant|p2a: Urshifu|slp
+|move|p1a: Gholdengo|Thunderbolt|p2a: Urshifu
+|-supereffective|p2a: Urshifu
+|-damage|p2a: Urshifu|0 fnt
+|faint|p2a: Urshifu
+|win|Aster

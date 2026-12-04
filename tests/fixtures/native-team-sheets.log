@@ -1,0 +1,32 @@
+|gen|9
+|gametype|doubles
+|player|p1|Aster|1|1582
+|player|p2|Mica|2|1617
+|teamsize|p1|6
+|teamsize|p2|6
+|tier|[Gen 9] Doubles Custom Game
+|clearpoke
+|poke|p1|Gholdengo, L50|
+|poke|p1|Incineroar, L50|
+|poke|p1|Amoonguss, L50|
+|poke|p1|Dragonite, L50|
+|poke|p1|Garchomp, L50|
+|poke|p1|Tyranitar, L50|
+|poke|p2|Flutter Mane, L50|
+|poke|p2|Rillaboom, L50|
+|poke|p2|Urshifu-Rapid-Strike, L50|
+|poke|p2|Milotic, L50|
+|poke|p2|Excadrill, L50|
+|poke|p2|Corviknight, L50|
+|teampreview
+|showteam|p1|Gholdengo||Leftovers|Good as Gold|Make It Rain,Shadow Ball,Nasty Plot,Protect|Modest|4,,,252,,252||31,0,31,31,31,31||50|,,,,,Steel]Incineroar||Safety Goggles|Intimidate|Fake Out,Flare Blitz,Knock Off,Parting Shot|Careful|252,4,,,,252||31,31,31,31,31,31||50|,,,,,Ghost]Amoonguss||Rocky Helmet|Regenerator|Spore,Rage Powder,Pollen Puff,Protect|Bold|252,,252,,4,||31,0,31,31,31,0||50|,,,,,Water]Dragonite||Choice Band|Multiscale|Extreme Speed,Outrage,Ice Spinner,Stomping Tantrum|Adamant|4,252,,,,252||31,31,31,31,31,31||50|,,,,,Normal]Garchomp||Clear Amulet|Rough Skin|Dragon Claw,Earthquake,Swords Dance,Protect|Jolly|4,252,,,,252||31,31,31,31,31,31||50|,,,,,Steel]Tyranitar||Assault Vest|Sand Stream|Rock Slide,Knock Off,Low Kick,Ice Punch|Adamant|252,252,,,,4||31,31,31,31,31,31||50|,,,,,Flying
+|showteam|p2|Flutter Mane||Booster Energy|Protosynthesis|Moonblast,Shadow Ball,Dazzling Gleam,Protect|Timid|4,,,252,,252||31,0,31,31,31,31||50|,,,,,Fairy]Rillaboom||Assault Vest|Grassy Surge|Fake Out,Grassy Glide,Wood Hammer,U-turn|Adamant|252,252,,,,4||31,31,31,31,31,31||50|,,,,,Fire]Urshifu-Rapid-Strike||Mystic Water|Unseen Fist|Surging Strikes,Close Combat,Aqua Jet,Protect|Jolly|4,252,,,,252||31,31,31,31,31,31||50|,,,,,Water]Milotic||Leftovers|Competitive|Scald,Ice Beam,Recover,Protect|Bold|252,,252,,4,||31,0,31,31,31,31||50|,,,,,Grass]Excadrill||Focus Sash|Sand Rush|Earthquake,Iron Head,Rock Slide,Protect|Jolly|4,252,,,,252||31,31,31,31,31,31||50|,,,,,Ground]Corviknight||Sitrus Berry|Mirror Armor|Brave Bird,Body Press,Tailwind,Roost|Impish|252,,252,,4,||31,31,31,31,31,31||50|,,,,,Dragon
+|start
+|switch|p1a: Gholdengo|Gholdengo, L50|100/100
+|switch|p1b: Incineroar|Incineroar, L50|100/100
+|switch|p2a: Flutter Mane|Flutter Mane, L50|100/100
+|switch|p2b: Rillaboom|Rillaboom, L50|100/100
+|turn|1
+|move|p1b: Incineroar|Fake Out|p2b: Rillaboom
+|-damage|p2b: Rillaboom|91/100
+|win|Aster

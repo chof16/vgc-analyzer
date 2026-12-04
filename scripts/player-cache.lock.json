@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "repository": "chof16/vgc-analyzer",
+  "tag": "player-cache-v1",
+  "asset": "player-cache-v1.zip",
+  "bytes": 11912829,
+  "sha256": "db6b182041f9ffdfc59b06810f24040aea2bf9b4c4434f211454a252595161fa",
+  "files": 7121,
+  "resourceLockSha256": "0905f9c20254b2c6803aeae990c274f4f7aef1e59d42bf494c6c71412aa57e65"
+}

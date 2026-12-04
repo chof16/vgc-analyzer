@@ -1,0 +1,9 @@
+[package]
+name = "vgc-pokemon-data"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+vgc-core.workspace = true
+serde_json.workspace = true
